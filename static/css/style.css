@@ -1283,9 +1283,9 @@ body.is-wish .idle-glow { animation: wish-glow 2.6s ease-out 1; }
   overflow: visible;
   animation: kitty-float var(--kd, 26s) ease-in-out var(--kdl, 0s) infinite alternate;
 }
-.kitty--a { --kw: 190px; --ko: 0.62; --kd: 30s; top: 10vh; left: 3vw; transform: rotate(-8deg); }
-.kitty--b { --kw: 130px; --ko: 0.54; --kd: 24s; --kdl: -6s; bottom: 12vh; right: 6vw; transform: rotate(12deg); }
-.kitty--c { --kw: 92px; --ko: 0.5; --kd: 20s; --kdl: -3s; top: 44vh; right: 15vw; transform: rotate(-10deg); }
+.kitty--a { --kw: 200px; --ko: 0.9; --kd: 30s; top: 8vh; left: 3vw; transform: rotate(-8deg); }
+.kitty--b { --kw: 140px; --ko: 0.75; --kd: 24s; --kdl: -6s; bottom: 12vh; right: 6vw; transform: rotate(12deg); }
+.kitty--c { --kw: 96px; --ko: 0.7; --kd: 20s; --kdl: -3s; top: 44vh; right: 15vw; transform: rotate(-10deg); }
 @keyframes kitty-float {
   from { translate: 0 0; }
   to { translate: 18px -26px; }
