@@ -228,6 +228,9 @@
     </div>
 
     <div class="player__vol">
+      <button class="neo-btn neo-btn--sm" id="lyricsBtn" type="button" aria-label="Ver la letra de la canción" aria-controls="lyrics" aria-expanded="false" data-magnetic>
+        <i data-lucide="file-text" aria-hidden="true"></i>
+      </button>
       <button class="neo-btn neo-btn--sm" id="muteBtn" type="button" aria-label="Silenciar">
         <i data-lucide="volume-2" class="ico-vol-hi" aria-hidden="true"></i>
         <i data-lucide="volume-1" class="ico-vol-lo" aria-hidden="true"></i>
@@ -238,6 +241,54 @@
 
     <p class="player__status" id="playerStatus" role="status" aria-live="polite"></p>
   </aside>
+
+  <section class="lyrics" id="lyrics" aria-labelledby="lyricsTitle" aria-hidden="true">
+    <div class="lyrics__backdrop" data-lyrics-close aria-hidden="true"></div>
+    <article class="lyrics__panel glass">
+      <header class="lyrics__head">
+        <h2 class="lyrics__title" id="lyricsTitle">Letra</h2>
+        <button class="neo-btn neo-btn--sm lyrics__close" type="button" data-lyrics-close aria-label="Cerrar la letra">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </header>
+      <div class="lyrics__scroll">
+        <p class="lyrics__text">¿Cuánto cuesta pasar más momentos contigo?<br>
+Ya lo intenté, no puedo ser tu amigo<br>
+Es imposible ser una amistad<br>
+Si eres mi otra mitad<br>
+¿Qué debo hacer para que te quedes conmigo?<br>
+No sé bailar, pero por ti me animo<br>
+Mi corazón te quiere a ti nomás<br>
+Ven, ya no sufras más<br>
+Porque tú<br>
+Eres perfecto pa' ser la madre de mis hijos<br>
+Que tengan tus ojos y lleven nuestro apellido<br>
+El tiempo es lento cuando tú no estás conmigo<br>
+Me encantas porque todo lo miras positivo<br>
+Esta no es una canción común<br>
+Es un sentimiento<br>
+Compa Jorge<br>
+Y puro ya sabes<br>
+Ay, ay, ay<br>
+Intentaré dormir para ya no pensarte<br>
+Eso es lo que dije antes de soñarte<br>
+Nunca había sentido esta sensación<br>
+Baby, I miss you<br>
+Si tan solo tú me miraras como antes<br>
+Con esos tiernos ojitos<br>
+Qué brillantes ya no brillen para mí<br>
+Te toca ser feliz<br>
+Que si la vida no nos vuelve a juntar más<br>
+Quiero que sepas, siempre te voy a esperar<br>
+Todos los días, las semanas, los siglos, los años<br>
+Aunque tal vez para ti ya seré un extraño<br>
+Yo quería casarme contigo en verdad<br>
+Quería que fueras tú de blanco en el altar<br>
+Sé que también tú querías vivirlo a mi lado<br>
+Tú mi inicial, yo la tuya, en la piel llevamos</p>
+      </div>
+    </article>
+  </section>
 
   <canvas id="fx" class="canvas-layer canvas-layer--fx" aria-hidden="true"></canvas>
 

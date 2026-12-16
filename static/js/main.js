@@ -1833,6 +1833,30 @@
   };
 
   /* ======================================================================
+     Letra de la cancion
+     ====================================================================== */
+  const Lyrics = {
+    init() {
+      this.root = $('#lyrics');
+      this.btn = $('#lyricsBtn');
+      if (!this.root || !this.btn) return;
+      this.btn.addEventListener('click', () => this.set(true));
+      $$('[data-lyrics-close]', this.root).forEach((el) => el.addEventListener('click', () => this.set(false)));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && this.root.classList.contains('is-on')) this.set(false);
+      });
+    },
+
+    set(on) {
+      this.root.classList.toggle('is-on', on);
+      this.root.setAttribute('aria-hidden', String(!on));
+      this.btn.setAttribute('aria-expanded', String(on));
+      if (on) this.root.querySelector('.lyrics__close').focus({ preventScroll: true });
+      else this.btn.focus({ preventScroll: true });
+    },
+  };
+
+  /* ======================================================================
      Arranque
      ====================================================================== */
   const boot = () => {
@@ -1845,6 +1869,7 @@
 
     Letter.init(app);
     Interactions.init();
+    Lyrics.init();
     Garden.grow();
     rain.start();
     fx.start();
