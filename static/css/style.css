@@ -1272,21 +1272,20 @@ body.is-wish .idle-glow { animation: wish-glow 2.6s ease-out 1; }
 /* ==========================================================================
    Siluetas de fondo (Hello Kitty)
    ========================================================================== */
+.kitty-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 .kitty {
   position: absolute;
   width: var(--kw, 120px);
   height: auto;
-  color: #f9a8d4;
-  opacity: var(--ko, 0.16);
-  filter: blur(var(--kb, 0px));
+  color: #ff9bd6;
+  opacity: var(--ko, 0.4);
+  filter: drop-shadow(0 0 10px rgba(255, 155, 214, 0.4));
   overflow: visible;
   animation: kitty-float var(--kd, 26s) ease-in-out var(--kdl, 0s) infinite alternate;
 }
-.kitty__body { fill: currentColor; }
-.kitty__whisk { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
-.kitty--a { --kw: 150px; --ko: 0.2; --kd: 30s; top: 12vh; left: 4vw; transform: rotate(-8deg); }
-.kitty--b { --kw: 96px; --ko: 0.13; --kb: 1px; --kd: 24s; --kdl: -6s; bottom: 14vh; right: 7vw; transform: rotate(14deg); }
-.kitty--c { --kw: 70px; --ko: 0.11; --kb: 2px; --kd: 20s; --kdl: -3s; top: 46vh; right: 16vw; transform: rotate(-10deg); }
+.kitty--a { --kw: 190px; --ko: 0.62; --kd: 30s; top: 10vh; left: 3vw; transform: rotate(-8deg); }
+.kitty--b { --kw: 130px; --ko: 0.54; --kd: 24s; --kdl: -6s; bottom: 12vh; right: 6vw; transform: rotate(12deg); }
+.kitty--c { --kw: 92px; --ko: 0.5; --kd: 20s; --kdl: -3s; top: 44vh; right: 15vw; transform: rotate(-10deg); }
 @keyframes kitty-float {
   from { translate: 0 0; }
   to { translate: 18px -26px; }

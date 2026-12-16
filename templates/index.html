@@ -32,21 +32,18 @@
     <span class="bg__orb bg__orb--c"></span>
     <span class="bg__grain"></span>
     <span class="bg__vignette"></span>
-    <svg class="kitty kitty--a" viewBox="-6 -4 132 104" focusable="false">
-      <path class="kitty__body" fill-rule="evenodd" d="M26 34 L22 8 Q21 4 25 6 L46 22 L74 22 L95 6 Q99 4 98 8 L94 34 Q104 44 104 56 Q104 80 60 86 Q16 80 16 56 Q16 44 26 34 Z M38 54 a4.5 6 0 1 0 9 0 a4.5 6 0 1 0 -9 0 Z M73 54 a4.5 6 0 1 0 9 0 a4.5 6 0 1 0 -9 0 Z M60 64 a2.6 2.6 0 1 0 0.1 0 Z"/>
-      <path class="kitty__body" d="M14 12 L4 5 Q2 12 4 19 Z M14 12 L24 5 Q26 12 24 19 Z"/>
-      <path class="kitty__whisk" d="M10 58 L-2 54 M10 64 L-2 67 M110 58 L122 54 M110 64 L122 67"/>
+    <svg class="kitty-defs" aria-hidden="true" focusable="false">
+      <defs>
+        <g id="hk-face">
+          <path fill="currentColor" fill-rule="evenodd" d="M24 30 L20 8 Q19 3 24 5 L40 18 Q60 13 80 18 L96 5 Q101 3 100 8 L96 30 Q110 40 110 58 Q110 86 60 88 Q10 86 10 58 Q10 40 24 30 Z M34 52 a4 7 0 1 0 8 0 a4 7 0 1 0 -8 0 Z M78 52 a4 7 0 1 0 8 0 a4 7 0 1 0 -8 0 Z M56 61 L64 61 L60 66 Z M56 74 a4 3 0 1 0 8 0 a4 3 0 1 0 -8 0 Z"/>
+          <path fill="currentColor" d="M90 14 C84 4 72 3 72 11 C72 19 84 20 90 14 Z M90 14 C96 4 108 3 108 11 C108 19 96 20 90 14 Z M87 14 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+          <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M10 56 L-4 52 M10 63 L-5 63 M10 70 L-4 74 M110 56 L124 52 M110 63 L125 63 M110 70 L124 74"/>
+        </g>
+      </defs>
     </svg>
-    <svg class="kitty kitty--b" viewBox="-6 -4 132 104" focusable="false">
-      <path class="kitty__body" fill-rule="evenodd" d="M26 34 L22 8 Q21 4 25 6 L46 22 L74 22 L95 6 Q99 4 98 8 L94 34 Q104 44 104 56 Q104 80 60 86 Q16 80 16 56 Q16 44 26 34 Z M38 54 a4.5 6 0 1 0 9 0 a4.5 6 0 1 0 -9 0 Z M73 54 a4.5 6 0 1 0 9 0 a4.5 6 0 1 0 -9 0 Z M60 64 a2.6 2.6 0 1 0 0.1 0 Z"/>
-      <path class="kitty__body" d="M14 12 L4 5 Q2 12 4 19 Z M14 12 L24 5 Q26 12 24 19 Z"/>
-      <path class="kitty__whisk" d="M10 58 L-2 54 M10 64 L-2 67 M110 58 L122 54 M110 64 L122 67"/>
-    </svg>
-    <svg class="kitty kitty--c" viewBox="-6 -4 132 104" focusable="false">
-      <path class="kitty__body" fill-rule="evenodd" d="M26 34 L22 8 Q21 4 25 6 L46 22 L74 22 L95 6 Q99 4 98 8 L94 34 Q104 44 104 56 Q104 80 60 86 Q16 80 16 56 Q16 44 26 34 Z M38 54 a4.5 6 0 1 0 9 0 a4.5 6 0 1 0 -9 0 Z M73 54 a4.5 6 0 1 0 9 0 a4.5 6 0 1 0 -9 0 Z M60 64 a2.6 2.6 0 1 0 0.1 0 Z"/>
-      <path class="kitty__body" d="M14 12 L4 5 Q2 12 4 19 Z M14 12 L24 5 Q26 12 24 19 Z"/>
-      <path class="kitty__whisk" d="M10 58 L-2 54 M10 64 L-2 67 M110 58 L122 54 M110 64 L122 67"/>
-    </svg>
+    <svg class="kitty kitty--a" viewBox="-8 -4 140 102" focusable="false"><use href="#hk-face"/></svg>
+    <svg class="kitty kitty--b" viewBox="-8 -4 140 102" focusable="false"><use href="#hk-face"/></svg>
+    <svg class="kitty kitty--c" viewBox="-8 -4 140 102" focusable="false"><use href="#hk-face"/></svg>
   </div>
 
   <canvas id="rain" class="canvas-layer" aria-hidden="true"></canvas>
