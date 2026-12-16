@@ -934,6 +934,11 @@ body.is-wish .idle-glow { animation: wish-glow 2.6s ease-out 1; }
   gap: 1.1rem;
   margin-top: 2.4rem;
 }
+.wish__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
 .wish__msg {
   min-height: 1.5em;
   margin: 0;

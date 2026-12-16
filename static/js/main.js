@@ -1838,21 +1838,22 @@
   const Lyrics = {
     init() {
       this.root = $('#lyrics');
-      this.btn = $('#lyricsBtn');
-      if (!this.root || !this.btn) return;
-      this.btn.addEventListener('click', () => this.set(true));
+      this.btns = $$('[data-lyrics-open]');
+      if (!this.root || !this.btns.length) return;
+      this.btns.forEach((btn) => btn.addEventListener('click', () => this.set(true, btn)));
       $$('[data-lyrics-close]', this.root).forEach((el) => el.addEventListener('click', () => this.set(false)));
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape' && this.root.classList.contains('is-on')) this.set(false);
       });
     },
 
-    set(on) {
+    set(on, btn) {
+      if (btn) this.opener = btn;
       this.root.classList.toggle('is-on', on);
       this.root.setAttribute('aria-hidden', String(!on));
-      this.btn.setAttribute('aria-expanded', String(on));
+      this.btns.forEach((b) => b.setAttribute('aria-expanded', String(on)));
       if (on) this.root.querySelector('.lyrics__close').focus({ preventScroll: true });
-      else this.btn.focus({ preventScroll: true });
+      else this.opener.focus({ preventScroll: true });
     },
   };
 
