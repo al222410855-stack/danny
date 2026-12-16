@@ -8,10 +8,10 @@
     track: '/static/music/cancion.mp3',
     phrase: 'Te quieroooo',
     wishes: [
-      'Deseo guardado. Que se cumpla, Danny.',
-      'Que este año te sorprenda para bien.',
-      'Que nunca te falten luz, risa ni cariño.',
-      'Pedido y escuchado. Que todo te salga bien.',
+      'Pensé en ti hoy. Espero que tengas una linda tarde, Danny.',
+      'Gracias por ser como eres.',
+      'Me alegra saber de ti.',
+      'Ojalá tu día vaya tan bien como tu sonrisa.',
     ],
   };
 
@@ -1827,7 +1827,7 @@
           this.wishIndex++;
           msg.classList.add('is-on');
         }, 260);
-        label.textContent = 'Pedir otro deseo';
+        label.textContent = 'Otro mensaje';
       });
     },
   };
