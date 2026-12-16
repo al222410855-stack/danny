@@ -510,7 +510,7 @@ body.is-wish .idle-glow { animation: wish-glow 2.6s ease-out 1; }
   border-radius: 12px;
   text-align: center;
   background:
-    linear-gradient(170deg, rgba(251, 236, 243, 0.22), rgba(241, 91, 155, 0.1) 60%, rgba(244, 51, 136, 0.06)),
+    linear-gradient(170deg, rgba(251, 236, 243, 0.1), rgba(241, 91, 155, 0.04) 60%, rgba(244, 51, 136, 0.02)),
     #361021;
   border: 1px solid rgba(248, 220, 232, 0.3);
   box-shadow: 0 -12px 34px -12px rgba(241, 91, 155, 0.5);
@@ -562,7 +562,9 @@ body.is-wish .idle-glow { animation: wish-glow 2.6s ease-out 1; }
   justify-items: center;
   gap: 0.1rem;
   pointer-events: none;
+  transition: opacity 0.35s ease;
 }
+.envelope.is-opening .envelope__address { opacity: 0; }
 .address__label {
   font: 600 clamp(0.5rem, 1.5vw, 0.62rem)/1 var(--sans);
   letter-spacing: 0.34em;
