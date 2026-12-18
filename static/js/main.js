@@ -5,7 +5,7 @@
      Configuracion
      ====================================================================== */
   const CONFIG = {
-    track: '/static/music/cancion.mp3',
+    track: 'static/music/cancion.mp3',
     phrase: 'Te quieroooo',
     wishes: [
       'Pensé en ti hoy. Espero que tengas una linda tarde, Danny.',
