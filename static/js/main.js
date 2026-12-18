@@ -1599,7 +1599,7 @@
         return;
       }
       const AC = window.AudioContext || window.webkitAudioContext;
-      if (!AC) {
+      if (!AC || window.location.protocol === 'file:') {
         this.graphFailed = true;
         return;
       }
